@@ -1,0 +1,2 @@
+obj\Debug\net8.0\Protos/Grading.cs \
+obj\Debug\net8.0\Protos/GradingGrpc.cs: Protos/grading.proto
